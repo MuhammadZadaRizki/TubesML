@@ -17,10 +17,10 @@ num_cols = artifact["num_cols"]
 feature_cols = artifact["feature_cols"]
 species_labels = artifact["species_labels"]
 
-culmen_length = st.number_input("Culmen Length (mm)", min_value=25.0, max_value=70.0, value=45.0, step=0.1)
-culmen_depth = st.number_input("Culmen Depth (mm)", min_value=10.0, max_value=25.0, value=17.5, step=0.1)
-flipper_length = st.number_input("Flipper Length (mm)", min_value=160.0, max_value=250.0, value=200.0, step=1.0)
-body_mass = st.number_input("Body Mass (g)", min_value=2000.0, max_value=7000.0, value=4300.0, step=50.0)
+culmen_length = st.number_input("Panjang Paruh/Culmen Length (mm) 25-70", min_value=25.0, max_value=70.0, value=45.0, step=0.1)
+culmen_depth = st.number_input("Ketebalan Paruh/Culmen Depth (mm) 10-25", min_value=10.0, max_value=25.0, value=17.5, step=0.1)
+flipper_length = st.number_input("Panjang Sirip/Flipper Length (mm) 160-250", min_value=160.0, max_value=250.0, value=200.0, step=1.0)
+body_mass = st.number_input("Massa Tubuh/Body Mass (g) 2000-7000", min_value=2000.0, max_value=7000.0, value=4300.0, step=50.0)
 sex = st.selectbox("Sex", options=["MALE", "FEMALE"])
 
 if st.button("Prediksi Spesies"):
